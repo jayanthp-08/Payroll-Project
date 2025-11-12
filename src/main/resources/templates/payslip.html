@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8" />
+  <title>Payslip</title>
+</head>
+<body>
+  <h1>Payslip for <span th:text="${employee.name}">Employee Name</span></h1>
+  <p>Gross Salary: <span th:text="${record.grossSalary}">0</span></p>
+  <p>Deductions: <span th:text="${record.deductions}">0</span></p>
+  <p>Net Salary: <span th:text="${record.netSalary}">0</span></p>
+</body>
+</html>
